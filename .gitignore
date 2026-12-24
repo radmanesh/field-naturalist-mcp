@@ -1,0 +1,16 @@
+# Secrets: never commit keys or local environment files.
+.env
+.env.*
+!.env.example
+*.key
+.totem/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+*.egg-info/
+dist/
+build/
+.cache/
